@@ -1,0 +1,48 @@
+{
+    "name": "duworks/send",
+    "description": "Send email, SMS, WhatsApp and one-time codes with DuSend.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://send.duworks.xyz/docs",
+    "keywords": [
+        "email",
+        "sms",
+        "whatsapp",
+        "otp",
+        "transactional-email",
+        "duworks",
+        "dusend"
+    ],
+    "authors": [
+        {
+            "name": "DuWorks",
+            "homepage": "https://duworks.xyz"
+        }
+    ],
+    "support": {
+        "docs": "https://send.duworks.xyz/docs",
+        "source": "https://github.com/Aoomle/duworks-send-php",
+        "issues": "https://github.com/Aoomle/duworks-send-php/issues"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "DuWorks\\Send\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DuWorks\\Send\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit tests"
+    }
+}
